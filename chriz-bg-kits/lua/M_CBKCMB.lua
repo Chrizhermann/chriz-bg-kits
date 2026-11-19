@@ -136,12 +136,12 @@ local function installHooks()
                     ["args"] = {
                         function(off) return {
                             "mov rax, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov rcx, qword ptr ds:[rax]",
+                            "mov rcx, qword ptr ds:[rax] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                         function(off) return {
                             "mov rax, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov rcx, qword ptr ds:[rax+8]",
+                            "mov rcx, qword ptr ds:[rax+8] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                     },
@@ -168,12 +168,12 @@ local function installHooks()
                     ["args"] = {
                         function(off) return {
                             "mov rdx, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov rcx, qword ptr ds:[rdx]",
+                            "mov rcx, qword ptr ds:[rdx] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                         function(off) return {
                             "mov rdx, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov rcx, qword ptr ds:[rdx+8]",
+                            "mov rcx, qword ptr ds:[rdx+8] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                     },
@@ -206,7 +206,7 @@ local function installHooks()
                 ["args"] = {
                     function(off) return {"mov qword ptr ss:[rsp+#$(1)], r14 #ENDL", {off}} end,
                     function(off) return {
-                        "mov rax, qword ptr ss:[rbp-0x41]",
+                        "mov rax, qword ptr ss:[rbp-0x41] #ENDL",
                         "mov qword ptr ss:[rsp+#$(1)], rax #ENDL", {off},
                     } end,
                     function(off) return {"mov qword ptr ss:[rsp+#$(1)], rbx #ENDL", {off}} end,
@@ -239,7 +239,7 @@ local function installHooks()
                 ["args"] = {
                     function(off) return {"mov qword ptr ss:[rsp+#$(1)], r14 #ENDL", {off}} end,
                     function(off) return {
-                        "mov rax, qword ptr ss:[rbp-0x41]",
+                        "mov rax, qword ptr ss:[rbp-0x41] #ENDL",
                         "mov qword ptr ss:[rsp+#$(1)], rax #ENDL", {off},
                     } end,
                     function(off) return {"mov qword ptr ss:[rsp+#$(1)], rbx #ENDL", {off}} end,

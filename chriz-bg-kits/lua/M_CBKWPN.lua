@@ -263,34 +263,34 @@ local function installHooks()
                     mov dword ptr ds:[rdx+20], r8d
                     mov r9, qword ptr ss:[rsp+30h]
                     mov qword ptr ds:[rdx+24], r9
-                    #MAKE_SHADOW_SPACE(64)
+                    #MAKE_SHADOW_SPACE(72)
                 ]]},
                 EEex_GenLuaCall("CBKWeaponUsability_NativeEval", {
                     ["labelSuffix"] = "_1",
                     ["args"] = {
                         function(off) return {
                             "mov rdx, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov rcx, qword ptr ds:[rdx]",
+                            "mov rcx, qword ptr ds:[rdx] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                         function(off) return {
                             "mov rdx, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov ecx, dword ptr ds:[rdx+8]",
+                            "mov ecx, dword ptr ds:[rdx+8] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                         function(off) return {
                             "mov rdx, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov ecx, dword ptr ds:[rdx+20]",
+                            "mov ecx, dword ptr ds:[rdx+20] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                         function(off) return {
                             "mov rdx, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov ecx, dword ptr ds:[rdx+16]",
+                            "mov ecx, dword ptr ds:[rdx+16] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                         function(off) return {
                             "mov rdx, #$(1)", {ctxPtr}, "#ENDL",
-                            "mov ecx, dword ptr ds:[rdx+12]",
+                            "mov ecx, dword ptr ds:[rdx+12] #ENDL",
                             "mov qword ptr ss:[rsp+#$(1)], rcx", {off}, "#ENDL",
                         } end,
                     },
