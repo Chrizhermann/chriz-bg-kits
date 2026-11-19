@@ -1,0 +1,28 @@
+{
+  "texts": {
+    "DAUNTING_DISPLAY": "Daunting Display"
+  },
+  "resources": [
+    {
+      "file": "CBKDTNG.SPL",
+      "name": { "text": "DAUNTING_DISPLAY" },
+      "spell_type": 4,
+      "level": 1,
+      "abilities": [
+        {
+          "location": 4,
+          "target": 1,
+          "min_level": 1,
+          "projectile": 1,
+          "effects": [
+            { "opcode": 54, "target": 2, "p1": -2, "duration": 12, "resource": "CBTCURSE" },
+            { "opcode": 325, "target": 2, "p1": -2, "duration": 12, "resource": "CBTCURSE" },
+            { "opcode": 0, "target": 2, "p1": -1, "duration": 12 },
+            { "opcode": 328, "target": 2, "p1": 1, "duration": 12, "resource": "CBTSTATE", "special": 1 },
+            { "opcode": 139, "target": 2, "p1": { "text": "DAUNTING_DISPLAY" }, "timing": 1 }
+          ]
+        }
+      ]
+    }
+  ]
+}

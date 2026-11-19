@@ -17,6 +17,7 @@ ALWAYS
     INCLUDE ~chriz-bg-kits/lib/cbk_bloodrager.tpa~
     INCLUDE ~chriz-bg-kits/lib/cbk_bards.tpa~
     INCLUDE ~chriz-bg-kits/lib/cbk_core_fixes.tpa~
+    INCLUDE ~chriz-bg-kits/lib/cbk_thieves.tpa~
   END
 END
 
@@ -79,3 +80,9 @@ LABEL ~chriz_bg_kits_core_fixes~
 REQUIRE_PREDICATE (FILE_EXISTS_IN_GAME ~M_CBKWPN.lua~ AND FILE_EXISTS_IN_GAME ~M_CBKSTR.lua~) @3
 REQUIRE_PREDICATE (!(MOD_IS_INSTALLED ~ARTISANSKITPACK/ARTISANSKITPACK.TP2~ ~0~) AND !(MOD_IS_INSTALLED ~BARDICWONDERS/BARDICWONDERS.TP2~ ~0~)) @2
 LAF cbk_install_core_fixes END
+
+BEGIN @330 DESIGNATED 330
+LABEL ~chriz_bg_kits_thief_swashbuckler~
+REQUIRE_PREDICATE (FILE_EXISTS_IN_GAME ~M_CBKCMB.lua~) @3
+REQUIRE_PREDICATE (!(MOD_IS_INSTALLED ~ARTISANSKITPACK/ARTISANSKITPACK.TP2~ ~0~) AND !(MOD_IS_INSTALLED ~BARDICWONDERS/BARDICWONDERS.TP2~ ~0~)) @2
+LAF cbk_install_thieves END

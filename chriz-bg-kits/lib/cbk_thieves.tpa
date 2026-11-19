@@ -1,0 +1,26 @@
+DEFINE_ACTION_FUNCTION cbk_install_thieves BEGIN
+  LAF cbk_install_res_thieves END
+  LAF cbk_ensure_splstate STR_VAR symbol = ~CBM_BONUS_TYPED~ RET typed_state = state END
+  COPY_EXISTING ~CBKDTNG.SPL~ ~override~
+    LPF ALTER_EFFECT INT_VAR match_opcode = 328 parameter2 = typed_state END
+  COPY ~%MOD_FOLDER%/patterns/CBKTHF.db~ ~EEex_scripts/extra_pattern_dbs/CBKTHF.db~
+  COPY ~%MOD_FOLDER%/lua/M_CBKTHF.lua~ ~override/M_CBKTHF.lua~
+
+  // Mod translation and the game's selected dialog.tlk may differ.
+  OUTER_SPRINT game_language ~en_US~
+  ACTION_IF (FILE_EXISTS ~weidu.conf~) BEGIN
+    COPY - ~weidu.conf~ ~weidu.conf~
+      REPLACE_EVALUATE CASE_INSENSITIVE ~lang_dir[ %TAB%]*=[ %TAB%]*\([A-Za-z_]+\)~ BEGIN
+        SPRINT game_language ~%MATCH1%~
+      END ~%MATCH0%~
+  END
+  ACTION_TO_LOWER game_language
+  ACTION_IF (~%game_language%~ STR_EQ ~en_us~) BEGIN
+    OUTER_SET thief_desc = RESOLVE_STR_REF (@331)
+    OUTER_SET swash_desc = RESOLVE_STR_REF (@332)
+    LAF cbk_update_kit_desc INT_VAR desc_strref = thief_desc STR_VAR kit_name = ~THIEF~ END
+    LAF cbk_update_kit_desc INT_VAR desc_strref = swash_desc STR_VAR kit_name = ~SWASHBUCKLER~ END
+  END ELSE BEGIN
+    PRINT @333
+  END
+END

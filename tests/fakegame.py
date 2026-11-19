@@ -467,6 +467,8 @@ def create_fake_game(
             ["CLASSID", "KITID", "LOWER", "DESCSTR", "MIXED", "BIOGRAPHY", "FALLEN", "BRIEFDESC", "FALLEN_NOTICE"],
             [
                 ["FIGHTER", "2", "16384", "3", "18", "3", "-1", "0", "18", "-1"],
+                ["THIEF", "4", "16384", "5", "19" if pre_mutate else "18", "5", "-1", "0", "18", "-1"],
+                ["SWASHBUCKLER", "4", "12", "5", "19" if pre_mutate else "18", "5", "-1", "0", "18", "-1"],
                 ["BERSERKER", "2", "1", "11", "18", "10", "-1", "0", "18", "-1"],
                 ["BARBARIAN", "2", "1073741824", "3", "18", "3", "-1", "0", "18", "-1"],
                 ["JESTER", "5", "14", "13", "18", "12", "-1", "0", "18", "-1"],

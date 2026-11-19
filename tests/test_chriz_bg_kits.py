@@ -27,7 +27,7 @@ STEAM_EXE = pathlib.Path(
     r"C:\Program Files (x86)\Steam\steamapps\common\Baldur's Gate II Enhanced Edition\Baldur.exe"
 )
 
-ALL_COMPONENTS_110 = ["100", "110", "200", "210", "220", "300", "310", "320"]
+ALL_COMPONENTS_110 = ["100", "110", "200", "210", "220", "300", "310", "320", "330"]
 
 
 def _sha256_tree(root: pathlib.Path, ignore_prefixes: tuple[str, ...]) -> dict[str, str]:
@@ -96,7 +96,7 @@ def test_01_build_resources_check() -> None:
         timeout=60,
     )
     assert res.returncode == 0, f"build_resources.py --check failed:\n{res.stdout}\n{res.stderr}"
-    assert "101 files" in res.stdout
+    assert "102 files" in res.stdout
 
 
 # ---------------------------------------------------------------------------
@@ -471,7 +471,7 @@ def test_07_steam_baldur_exe_patterns_unique() -> None:
     assert STEAM_EXE.is_file(), f"Steam Baldur.exe not found at {STEAM_EXE}"
     data = STEAM_EXE.read_bytes()
     db_files = sorted((MOD_DIR / "patterns").glob("*.db"))
-    assert len(db_files) == 4
+    assert len(db_files) == 5
     checked = 0
     for db in db_files:
         for line in db.read_text(encoding="utf-8").splitlines():
@@ -480,7 +480,7 @@ def test_07_steam_baldur_exe_patterns_unique() -> None:
                 matches = list(_pattern_to_regex(pat).finditer(data))
                 assert len(matches) == 1, f"{db.name} matched {len(matches)} times (expected 1)"
                 checked += 1
-    assert checked == 9
+    assert checked == 17
 
 
 # ---------------------------------------------------------------------------

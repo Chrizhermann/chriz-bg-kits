@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Component `330` adds weapon-specific Sneak Attack damage for the single-class unkitted Thief and gives the single-class Swashbuckler Riposte and Daunting Display. [Rules and level progression](README.md#thief-and-swashbuckler)
+- Fixed a startup error in component `100` that prevented the combat and weapon-usability rules from loading on EEex 1.3.1.
+
 ## v0.2.0 (2026-11-16) — Races, Global Non-Warrior APR, Stonefire Sorcerer & Elementalist
 - **Upgraded Component `100` (`chriz_bg_kits_kernel`):**
   - `M_CBKAPR.lua`: Global Non-Warrior Proficiency APR dynamically decoded from `WSPATCK.2DA` column 1 (`+0.5 APR` at 2–4 pips, `+1.0` or `+1.5` under True Grandmastery at 5 pips) for every non-warrior wielding a weapon (`89..110`, `115`) with `>= 2` pips, sharing `CBR_TEMPUS_SPEC_APR` idempotence.

@@ -12,6 +12,31 @@
 @300 = ~Standalone Fighter Kit: Bloodrager~
 @310 = ~Bard Overhaul: Jester & Skald~
 @320 = ~Core Kit & HLA Fixes (Archer Called Shot, Physical Hardiness, Resist Magic, Deathblows, Dual-Class Kit Names)~
+@330 = ~Thief Overhaul: Sneak Attack and Swashbuckler~
+@331 = ~THIEF: Thieves rely on guile and precision. They may wear armor up to studded leather and carry a buckler. They can use long swords, short swords, katanas, scimitars, daggers, clubs, quarterstaves, crossbows, shortbows, darts, and slings. They may invest one proficiency point in any available weapon or fighting style.
+
+A Thief has a d6 Hit Die, may be of any alignment except Lawful Good, and uses Dexterity as the prime requisite for dual-classing. Thieving skills begin with 10% Open Locks, 15% Pick Pockets, 5% Find Traps, 10% Move Silently, and 5% Hide in Shadows. A Thief distributes 40 points at level 1 and 25 per level thereafter among those skills, Detect Illusion, and Set Traps.
+
+Set Snare: Thieves can place a snare in a location free of visible enemies. Only enemies trigger it, and its effects grow stronger with level. Thieves gain one use per day at level 1 and one more every five levels.
+
+Backstab: A strike from hiding against an enemy's back may multiply weapon damage. The multiplier is x2 at levels 1–4, x3 at 5–8, x4 at 9–12, and x5 at level 13 onward.
+
+Sneak Attack: From level 3, a single-class party Thief deals extra damage on a successful melee hit with a backstab-capable weapon. A rear attack qualifies even in plain sight and when fighting alone. A flank attack qualifies while the enemy is making melee attacks against another party member. Backstab immunity protects against this damage.
+
+                         Level 3 / Level 9 / Level 15
+Dagger:               +1d6 / +2d4 / +2d6
+Short sword:       +3 / +4 / +6
+Other weapons: +2 / +3 / +4
+
+Sneak Attack can trigger once per round. An ordinary Backstab uses the same opportunity and applies its usual multiplier. The extra damage uses the weapon's damage type and is never multiplied by a critical hit. Enabling the game's 3E Thief Sneak Attack option disables this version of Sneak Attack.~
+@332 = ~SWASHBUCKLER: Swashbucklers win fights through footwork, precision and audacity. They gain a +1 Armor Class bonus and a further +1 Armor Class, +1 to hit, and +1 damage every five levels. They may specialize in melee weapons available to thieves and invest up to three points in Two-Weapon Style. They cannot Backstab.
+
+Riposte: A single-class party Swashbuckler makes an immediate extra main-hand melee attack when an enemy within weapon reach misses them in melee. The counterattack rolls to hit normally and can be attempted once per round. It extends the weapon's critical hit range by one point at level 6, two at level 10, and three at level 15. A weapon that normally scores critical hits on 20 therefore scores them on 19–20, 18–20, or 17–20 on a Riposte. The target's normal protection against critical hits applies.
+
+From level 10, a Swashbuckler can also respond to attacks against a party member within 5 feet, provided the attacker is within the Swashbuckler's weapon reach. An enemy's natural melee attack roll of 1–4 can trigger a Riposte even if the attack hit. Any damage from that attack still applies.
+
+Daunting Display: From level 6, the first Riposte that lands in a fight intimidates each enemy within 15 feet that can see the Swashbuckler. Each must Save vs. Death or suffer a -2 penalty to attack rolls and all saving throws and a one-point Armor Class penalty for two rounds. The initial save suffers a cumulative -1 penalty at each of levels 10 and 15 and Charisma scores of 15, 18, and 20. Immunity to fear protects against the display.~
+@333 = ~The Thief and Swashbuckler descriptions are available in English.~
 
 @201 = ~Holy Power~
 @202 = ~Holy Power

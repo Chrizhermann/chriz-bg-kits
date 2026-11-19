@@ -1,0 +1,43 @@
+; BG2:EE/EET 2.7.3.0. Each site is inside the named engine routine.
+[CBK-Thief-Swing]
+Pattern=48895C24185556574154415541564157488D6C24B04881EC50010000
+NoCache=1
+
+; Swing after weapon/ability/weapon-protection identification, before APR scheduling
+[CBK-Thief-Swing-Dispatch]
+Pattern=4889442420E8????????6683BB9A4B0000FF0F85????????4439B3A44E0000
+Operations=ADD 10
+NoCache=1
+
+; Swing prepares the natural melee Hit call. Used as the immediate reaction entry.
+[CBK-Thief-Melee-Resolve]
+Pattern=4438B3A84B00000F849FFEFFFF44897424604439B3AC4B0000741C488B8B08100000
+Operations=ADD 13
+NoCache=1
+
+[CBK-Thief-Hit-Melee]
+Pattern=488D4424604C8B642458458BCD4D8BC489742428498BD74889442420488BCBE8????????84C0
+Operations=ADD 31
+NoCache=1
+
+[CBK-Thief-Hit-Projectile]
+Pattern=488D442460488B7C2458458BCD4C8BC789742428498BD74889442420488BCBE8????????84C0
+Operations=ADD 31
+NoCache=1
+
+; Hit calls GetCriticalValue with selector 0 for critical hits (1 is critical misses).
+[CBK-Thief-Critical-Hit]
+Pattern=4803CBE8????????0FBF0D????????2BC8394DC00F8C
+Operations=ADD 3
+NoCache=1
+
+[CBK-Thief-Damage-Start]
+Pattern=488945F7488B45774C8BF24C8BBD8F000000488BF9
+Operations=ADD 4
+NoCache=1
+
+; Damage uses a normal Backstab multiplier on this branch.
+[CBK-Thief-Backstab]
+Pattern=0FBFC8488D5424580FBFF60FAFF1488D4D87
+Operations=ADD 8
+NoCache=1
