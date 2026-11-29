@@ -479,6 +479,78 @@
               "power": 0,
               "timing": 1,
               "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 2,
               "resource": "CBKUMB2"
             },
             {
@@ -502,6 +574,64 @@
               "duration": 30
             },
             {
+              "opcode": 142,
+              "target": 1,
+              "power": 0,
+              "p1": 0,
+              "p2": 69,
+              "timing": 0,
+              "dispel": 2,
+              "duration": 30
+            },
+            {
+              "opcode": 233,
+              "target": 1,
+              "power": 0,
+              "p1": 2,
+              "p2": 125,
+              "timing": 0,
+              "dispel": 2,
+              "duration": 30
+            },
+            {
+              "opcode": 328,
+              "target": 1,
+              "power": 0,
+              "p1": 0,
+              "p2": 6,
+              "timing": 0,
+              "dispel": 2,
+              "duration": 30,
+              "special": 1
+            },
+            {
+              "opcode": 206,
+              "target": 1,
+              "power": 0,
+              "timing": 0,
+              "dispel": 2,
+              "duration": 30,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 206,
+              "target": 1,
+              "power": 0,
+              "timing": 0,
+              "dispel": 2,
+              "duration": 30,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 206,
+              "target": 1,
+              "power": 0,
+              "timing": 0,
+              "dispel": 2,
+              "duration": 30,
+              "resource": "SPPR717a"
+            },
+            {
               "opcode": 232,
               "target": 1,
               "power": 0,
@@ -511,16 +641,6 @@
               "dispel": 2,
               "duration": 30,
               "resource": "CBKUMB2B"
-            },
-            {
-              "opcode": 142,
-              "target": 1,
-              "power": 0,
-              "p1": 0,
-              "p2": 69,
-              "timing": 0,
-              "dispel": 2,
-              "duration": 30
             }
           ]
         }

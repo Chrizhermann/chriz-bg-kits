@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.2 (2026-11-30) — Fire/Frost Shield & Elemental Form Insect Immunity + `op232` Effect-Order Fix
+- **Umberlee `Tempest Shroud` (`CBKUMB2`):** Added `stat 125 = 2`, `BLUE_FIRESHIELD`, `op206 SPPR319a/517a/717a`, and leading `op321` insect-swarm dispersal; moved `op232` (`CBKUMB2B`) to the final effect slot so engine `op232` self-immunity no longer suppresses icon `69` (`Fireshield (Blue)`) or insect-swarm protections.
+- **Elementalist `Elemental Ward (Fire)` (`CBKEL43`) & Level 12+ Elemental Forms (`CBKELF1`–`4` / `CBKEF13`–`44`):** Added `stat 125 = 1`, `RED_FIRESHIELD`, and `op206` insect-swarm blocking/dispersal (Level 12+ forms align with Druid Elemental Transformations); moved `op232` (`CBKELFA`) to the final effect slot in `CBKEL43` so all ward shield protections apply reliably.
+
 ## v0.3.1 (2026-11-20) — Single/Dual-Class Kits Only, External `yeslick-npc` Compat & `Priest of <Deity>` Naming
 - **No Player Multiclass Kits (Single-Class & Dual-Class Only):** Removed player multiclass kit delivery (`cbk_multiclass.tpa` / `cbk_enable_multiclass_cleric_kit`); Component `110` keeps all multiclass `K_*` tables strictly `1   0` unkitted even if an upstream mod previously wrote kit rows into them.
 - **Retired Standalone `Alaghor of Clangeddin` Component:** Removed `defs/alaghor.json`, `cbk_alaghor.tpa`, and bundled `CBKALG*`/`CBKLPAL` resources so `yeslick-npc` remains the canonical owner of `LK_ALAGHOR`. Added `cbk_sync_yeslick_alaghor` in `100` (`cbk_kernel.tpa`) and `320` (`cbk_core_fixes.tpa`) to automatically grant external `LK_ALAGHOR` Battle Axe usability (`CBKWPN.2DA`) and Fighter/Cleric Battle Axe level-up pips (`CBRKPKIT.2DA`) when `yeslick-npc` is installed.
