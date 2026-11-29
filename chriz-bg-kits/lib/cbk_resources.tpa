@@ -129,38 +129,38 @@ DEFINE_ACTION_FUNCTION cbk_install_res_elementalist BEGIN
   COPY ~%MOD_FOLDER%/res/CBKEF42.ITM~ ~override/CBKEF42.ITM~
     WRITE_LONG 0x1a2 cbk_splprot_CBK_STATE_ELM_HLA_EQ
   COPY ~%MOD_FOLDER%/res/CBKEF43.ITM~ ~override/CBKEF43.ITM~
-    WRITE_LONG 0x382 cbk_splprot_CBK_STATE_ELM_HLA_EQ
+    WRITE_LONG 0x412 cbk_splprot_CBK_STATE_ELM_HLA_EQ
   COPY ~%MOD_FOLDER%/res/CBKEF44.ITM~ ~override/CBKEF44.ITM~
-    WRITE_LONG 0x382 cbk_splprot_CBK_STATE_ELM_HLA_EQ
+    WRITE_LONG 0x412 cbk_splprot_CBK_STATE_ELM_HLA_EQ
   COPY ~%MOD_FOLDER%/res/CBKELF0.SPL~ ~override/CBKELF0.SPL~
   COPY ~%MOD_FOLDER%/res/CBKELF1.SPL~ ~override/CBKELF1.SPL~
     WRITE_LONG 0x55a cbk_state_CBK_ELM_FIRE
     WRITE_LONG 0xa3a cbk_state_CBK_ELM_FIRE
     WRITE_LONG 0xf1a cbk_state_CBK_ELM_FIRE
-    WRITE_LONG 0x13fa cbk_state_CBK_ELM_FIRE
-    WRITE_LONG 0x18da cbk_state_CBK_ELM_FIRE
-    WRITE_LONG 0x1d8a cbk_state_CBK_ELM_FIRE
+    WRITE_LONG 0x15aa cbk_state_CBK_ELM_FIRE
+    WRITE_LONG 0x1c3a cbk_state_CBK_ELM_FIRE
+    WRITE_LONG 0x229a cbk_state_CBK_ELM_FIRE
   COPY ~%MOD_FOLDER%/res/CBKELF2.SPL~ ~override/CBKELF2.SPL~
     WRITE_LONG 0x55a cbk_state_CBK_ELM_WATER
     WRITE_LONG 0xa3a cbk_state_CBK_ELM_WATER
     WRITE_LONG 0xf1a cbk_state_CBK_ELM_WATER
-    WRITE_LONG 0x13fa cbk_state_CBK_ELM_WATER
-    WRITE_LONG 0x18da cbk_state_CBK_ELM_WATER
-    WRITE_LONG 0x1d8a cbk_state_CBK_ELM_WATER
+    WRITE_LONG 0x15aa cbk_state_CBK_ELM_WATER
+    WRITE_LONG 0x1c3a cbk_state_CBK_ELM_WATER
+    WRITE_LONG 0x229a cbk_state_CBK_ELM_WATER
   COPY ~%MOD_FOLDER%/res/CBKELF3.SPL~ ~override/CBKELF3.SPL~
     WRITE_LONG 0x55a cbk_state_CBK_ELM_AIR
     WRITE_LONG 0xa3a cbk_state_CBK_ELM_AIR
     WRITE_LONG 0xf1a cbk_state_CBK_ELM_AIR
-    WRITE_LONG 0x13fa cbk_state_CBK_ELM_AIR
-    WRITE_LONG 0x18da cbk_state_CBK_ELM_AIR
-    WRITE_LONG 0x1dba cbk_state_CBK_ELM_AIR
+    WRITE_LONG 0x15aa cbk_state_CBK_ELM_AIR
+    WRITE_LONG 0x1c3a cbk_state_CBK_ELM_AIR
+    WRITE_LONG 0x22ca cbk_state_CBK_ELM_AIR
   COPY ~%MOD_FOLDER%/res/CBKELF4.SPL~ ~override/CBKELF4.SPL~
     WRITE_LONG 0x55a cbk_state_CBK_ELM_EARTH
     WRITE_LONG 0xa3a cbk_state_CBK_ELM_EARTH
     WRITE_LONG 0xf1a cbk_state_CBK_ELM_EARTH
-    WRITE_LONG 0x13fa cbk_state_CBK_ELM_EARTH
-    WRITE_LONG 0x18da cbk_state_CBK_ELM_EARTH
-    WRITE_LONG 0x1d8a cbk_state_CBK_ELM_EARTH
+    WRITE_LONG 0x15aa cbk_state_CBK_ELM_EARTH
+    WRITE_LONG 0x1c3a cbk_state_CBK_ELM_EARTH
+    WRITE_LONG 0x229a cbk_state_CBK_ELM_EARTH
   COPY ~%MOD_FOLDER%/res/CBKEL11.SPL~ ~override/CBKEL11.SPL~
   COPY ~%MOD_FOLDER%/res/CBKEL12.SPL~ ~override/CBKEL12.SPL~
   COPY ~%MOD_FOLDER%/res/CBKEL21.SPL~ ~override/CBKEL21.SPL~

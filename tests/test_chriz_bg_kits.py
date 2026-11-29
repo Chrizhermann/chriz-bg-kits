@@ -432,6 +432,35 @@ def test_03_clean_install_all_components(tmp_path: pathlib.Path, mode: str, extr
     assert "AP_CBKELHLA" in luel0_abs and luel0_abs["AP_CBKELHLA"][6] == "1"
     assert not any("SPPR731" in k or "SPPR732" in k for k in luel0_abs)
 
+    # Fire/Frost Shield and Level 12+ Elemental Form insect-swarm protections
+    swarm_subs = {"SPPR319A", "SPPR319B", "SPPR319C", "SPPR517A", "SPPR517B", "SPPR517C", "SPPR717A", "SPPR717B", "SPPR717C"}
+    swarm_bases = {"SPPR319A", "SPPR517A", "SPPR717A"}
+    for itm_name in ("CBKEF13.ITM", "CBKEF14.ITM"):
+        itm = parse_itm_v1((ovr / itm_name).read_bytes())
+        eq = itm["equipping_effects"]
+        assert any(fx["opcode"] == 233 and fx["p2"] == 125 and fx["p1"] == 1 for fx in eq)
+        assert any(fx["opcode"] == 328 and fx["p2"] == 5 and fx["special"] == 1 for fx in eq)
+        assert {fx["resource"] for fx in eq if fx["opcode"] == 206} >= swarm_bases
+    for itm_name in ("CBKEF23.ITM", "CBKEF24.ITM", "CBKEF33.ITM", "CBKEF34.ITM", "CBKEF43.ITM", "CBKEF44.ITM"):
+        itm = parse_itm_v1((ovr / itm_name).read_bytes())
+        assert {fx["resource"] for fx in itm["equipping_effects"] if fx["opcode"] == 206} >= swarm_bases
+    for form_spl in ("CBKELF1.SPL", "CBKELF2.SPL", "CBKELF3.SPL", "CBKELF4.SPL"):
+        spl = parse_spl((ovr / form_spl).read_bytes())
+        for ab in spl["abilities"]:
+            if ab["min_level"] >= 12:
+                assert {fx["resource"] for fx in ab["effects"] if fx["opcode"] == 321} >= swarm_subs
+    cbkumb2 = parse_spl((ovr / "CBKUMB2.SPL").read_bytes())
+    umb_fx = cbkumb2["abilities"][0]["effects"]
+    assert {fx["resource"] for fx in umb_fx if fx["opcode"] == 321} >= swarm_subs
+    assert any(fx["opcode"] == 233 and fx["p2"] == 125 and fx["p1"] == 2 for fx in umb_fx)
+    assert any(fx["opcode"] == 328 and fx["p2"] == 6 and fx["special"] == 1 for fx in umb_fx)
+    assert {fx["resource"] for fx in umb_fx if fx["opcode"] == 206} >= swarm_bases
+    cbkel43_def = parse_spl((MOD_DIR / "res" / "CBKEL43.SPL").read_bytes())["abilities"][0]["effects"]
+    assert {fx["resource"] for fx in cbkel43_def if fx["opcode"] == 321} >= swarm_subs
+    assert any(fx["opcode"] == 233 and fx["p2"] == 125 and fx["p1"] == 1 for fx in cbkel43_def)
+    assert any(fx["opcode"] == 328 and fx["p2"] == 5 and fx["special"] == 1 for fx in cbkel43_def)
+    assert {fx["resource"] for fx in cbkel43_def if fx["opcode"] == 206} >= swarm_bases
+
     # CBKWPN rules for Stonefire & Elementalist
     cbkwpn_rows = _read_2da_rows(ovr / "CBKWPN.2DA")
     sf_rules = {(r[3], r[4], r[5]) for r in cbkwpn_rows if r[2] == str(sf_ids)}

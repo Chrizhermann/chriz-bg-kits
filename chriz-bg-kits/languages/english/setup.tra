@@ -164,7 +164,7 @@ One-time passive High-Level Ability. While transformed into an Elemental Form, t
 @2238 = ~Vitriolic Sphere~
 @2239 = ~Vitriolic Sphere: Hurls a sphere of emerald acid dealing 1d4 acid damage per level (up to 15d4, Save vs. Spell for half) plus 2d4 lingering acid damage on a failed save.~
 @2240 = ~Fire Shield (Red)~
-@2241 = ~Fire Shield (Red): Wreathes the caster in flames granting +50% Fire resistance and inflicting fire damage on melee attackers.~
+@2241 = ~Fire Shield (Red): Wreathes the caster in flames granting +50% Fire resistance, inflicting fire damage on melee attackers, and dispersing and blocking insect swarms.~
 @2242 = ~Cone of Cold~
 @2243 = ~Cone of Cold: Projects a freezing cone dealing 10d4+10 cold damage (Save vs. Spell for half).~
 @2244 = ~Sunfire~
@@ -351,7 +351,7 @@ Range: Caster
 Duration: 5 rounds
 Casting Time: 1
 
-Surrounds the Priest of Umberlee in a howling squall of freezing spray and gale-force winds, granting +2 Armor Class, +50% Missile resistance, and inflicting 1d6+2 Cold damage on any creature that strikes the caster.~
+Surrounds the Priest of Umberlee in a howling squall of freezing spray and gale-force winds, granting +2 Armor Class, +50% Missile resistance, inflicting 1d6+2 Cold damage on any creature that strikes the caster, and dispersing and blocking insect swarms.~
 @2507 = ~Icelance~
 @2508 = ~Icelance
 Level: 3

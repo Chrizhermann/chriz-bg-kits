@@ -476,6 +476,39 @@
           "p1": 0,
           "p2": 13,
           "timing": 2
+        },
+        {
+          "opcode": 233,
+          "target": 1,
+          "p1": 1,
+          "p2": 125,
+          "timing": 2
+        },
+        {
+          "opcode": 328,
+          "target": 1,
+          "p1": 0,
+          "p2": 5,
+          "timing": 2,
+          "special": 1
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR319a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR517a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR717a"
         }
       ],
       "abilities": [
@@ -615,6 +648,39 @@
           "p1": 0,
           "p2": 13,
           "timing": 2
+        },
+        {
+          "opcode": 233,
+          "target": 1,
+          "p1": 1,
+          "p2": 125,
+          "timing": 2
+        },
+        {
+          "opcode": 328,
+          "target": 1,
+          "p1": 0,
+          "p2": 5,
+          "timing": 2,
+          "special": 1
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR319a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR517a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR717a"
         }
       ],
       "abilities": [
@@ -862,6 +928,24 @@
           "p1": 0,
           "p2": 13,
           "timing": 2
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR319a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR517a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR717a"
         }
       ],
       "abilities": [
@@ -990,6 +1074,24 @@
           "p1": 0,
           "p2": 13,
           "timing": 2
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR319a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR517a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR717a"
         }
       ],
       "abilities": [
@@ -1244,6 +1346,24 @@
           "p1": 0,
           "p2": 13,
           "timing": 2
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR319a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR517a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR717a"
         }
       ],
       "abilities": [
@@ -1382,6 +1502,24 @@
           "p1": 0,
           "p2": 13,
           "timing": 2
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR319a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR517a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR717a"
         }
       ],
       "abilities": [
@@ -1683,6 +1821,24 @@
           "p1": 0,
           "p2": 13,
           "timing": 2
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR319a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR517a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR717a"
         }
       ],
       "abilities": [
@@ -1831,6 +1987,24 @@
           "p1": 0,
           "p2": 13,
           "timing": 2
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR319a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR517a"
+        },
+        {
+          "opcode": 206,
+          "target": 1,
+          "timing": 2,
+          "resource": "SPPR717a"
         }
       ],
       "abilities": [
@@ -2575,6 +2749,69 @@
               "opcode": 321,
               "target": 1,
               "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
               "resource": "CBKELF1"
             },
             {
@@ -2754,6 +2991,69 @@
               "opcode": 321,
               "target": 1,
               "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
               "resource": "CBKELF1"
             },
             {
@@ -2921,6 +3221,69 @@
           "speed": 4,
           "projectile": 1,
           "effects": [
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
             {
               "opcode": 321,
               "target": 1,
@@ -3641,6 +4004,69 @@
               "opcode": 321,
               "target": 1,
               "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
               "resource": "CBKELF1"
             },
             {
@@ -3820,6 +4246,69 @@
               "opcode": 321,
               "target": 1,
               "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
               "resource": "CBKELF1"
             },
             {
@@ -3987,6 +4476,69 @@
           "speed": 4,
           "projectile": 1,
           "effects": [
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
             {
               "opcode": 321,
               "target": 1,
@@ -4707,6 +5259,69 @@
               "opcode": 321,
               "target": 1,
               "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
               "resource": "CBKELF1"
             },
             {
@@ -4886,6 +5501,69 @@
               "opcode": 321,
               "target": 1,
               "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
               "resource": "CBKELF1"
             },
             {
@@ -5061,6 +5739,69 @@
           "speed": 4,
           "projectile": 1,
           "effects": [
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
             {
               "opcode": 321,
               "target": 1,
@@ -5789,6 +6530,69 @@
               "opcode": 321,
               "target": 1,
               "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
               "resource": "CBKELF1"
             },
             {
@@ -5968,6 +6772,69 @@
               "opcode": 321,
               "target": 1,
               "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
               "resource": "CBKELF1"
             },
             {
@@ -6135,6 +7002,69 @@
           "speed": 4,
           "projectile": 1,
           "effects": [
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "timing": 1,
+              "dispel": 2,
+              "resource": "SPPR319a"
+            },
             {
               "opcode": 321,
               "target": 1,
@@ -6967,6 +7897,78 @@
             {
               "opcode": 321,
               "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR717c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR717b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR717a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR517c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR517b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR319c"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR319b"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
+              "power": 0,
+              "timing": 1,
+              "dispel": 3,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 321,
+              "target": 1,
               "timing": 1,
               "resource": "CBKEL43"
             },
@@ -7000,6 +8002,54 @@
               "dispel": 1,
               "duration": 60,
               "resource": "CBKELFA"
+            },
+            {
+              "opcode": 233,
+              "target": 1,
+              "power": 4,
+              "p1": 1,
+              "p2": 125,
+              "timing": 0,
+              "dispel": 1,
+              "duration": 60
+            },
+            {
+              "opcode": 328,
+              "target": 1,
+              "power": 4,
+              "p1": 0,
+              "p2": 5,
+              "timing": 0,
+              "dispel": 1,
+              "duration": 60,
+              "special": 1
+            },
+            {
+              "opcode": 206,
+              "target": 1,
+              "power": 4,
+              "timing": 0,
+              "dispel": 1,
+              "duration": 60,
+              "resource": "SPPR319a"
+            },
+            {
+              "opcode": 206,
+              "target": 1,
+              "power": 4,
+              "timing": 0,
+              "dispel": 1,
+              "duration": 60,
+              "resource": "SPPR517a"
+            },
+            {
+              "opcode": 206,
+              "target": 1,
+              "power": 4,
+              "timing": 0,
+              "dispel": 1,
+              "duration": 60,
+              "resource": "SPPR717a"
             }
           ]
         }
