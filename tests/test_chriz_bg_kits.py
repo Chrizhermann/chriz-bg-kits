@@ -455,11 +455,13 @@ def test_03_clean_install_all_components(tmp_path: pathlib.Path, mode: str, extr
     assert any(fx["opcode"] == 233 and fx["p2"] == 125 and fx["p1"] == 2 for fx in umb_fx)
     assert any(fx["opcode"] == 328 and fx["p2"] == 6 and fx["special"] == 1 for fx in umb_fx)
     assert {fx["resource"] for fx in umb_fx if fx["opcode"] == 206} >= swarm_bases
+    assert umb_fx[-1]["opcode"] == 232
     cbkel43_def = parse_spl((MOD_DIR / "res" / "CBKEL43.SPL").read_bytes())["abilities"][0]["effects"]
     assert {fx["resource"] for fx in cbkel43_def if fx["opcode"] == 321} >= swarm_subs
     assert any(fx["opcode"] == 233 and fx["p2"] == 125 and fx["p1"] == 1 for fx in cbkel43_def)
     assert any(fx["opcode"] == 328 and fx["p2"] == 5 and fx["special"] == 1 for fx in cbkel43_def)
     assert {fx["resource"] for fx in cbkel43_def if fx["opcode"] == 206} >= swarm_bases
+    assert cbkel43_def[-1]["opcode"] == 232
 
     # CBKWPN rules for Stonefire & Elementalist
     cbkwpn_rows = _read_2da_rows(ovr / "CBKWPN.2DA")

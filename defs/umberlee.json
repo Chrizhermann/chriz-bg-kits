@@ -574,17 +574,6 @@
               "duration": 30
             },
             {
-              "opcode": 232,
-              "target": 1,
-              "power": 0,
-              "p1": 1,
-              "p2": 0,
-              "timing": 0,
-              "dispel": 2,
-              "duration": 30,
-              "resource": "CBKUMB2B"
-            },
-            {
               "opcode": 142,
               "target": 1,
               "power": 0,
@@ -641,6 +630,17 @@
               "dispel": 2,
               "duration": 30,
               "resource": "SPPR717a"
+            },
+            {
+              "opcode": 232,
+              "target": 1,
+              "power": 0,
+              "p1": 1,
+              "p2": 0,
+              "timing": 0,
+              "dispel": 2,
+              "duration": 30,
+              "resource": "CBKUMB2B"
             }
           ]
         }

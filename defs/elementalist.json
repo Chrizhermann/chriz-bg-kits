@@ -7993,17 +7993,6 @@
               "duration": 60
             },
             {
-              "opcode": 232,
-              "target": 1,
-              "power": 4,
-              "p1": 0,
-              "p2": 0,
-              "timing": 0,
-              "dispel": 1,
-              "duration": 60,
-              "resource": "CBKELFA"
-            },
-            {
               "opcode": 233,
               "target": 1,
               "power": 4,
@@ -8050,6 +8039,17 @@
               "dispel": 1,
               "duration": 60,
               "resource": "SPPR717a"
+            },
+            {
+              "opcode": 232,
+              "target": 1,
+              "power": 4,
+              "p1": 0,
+              "p2": 0,
+              "timing": 0,
+              "dispel": 1,
+              "duration": 60,
+              "resource": "CBKELFA"
             }
           ]
         }
