@@ -277,21 +277,88 @@ function state.SyncTidalHealing(sprite, inWater)
     return swapped
 end
 
+local function isCallable(v)
+    local t = type(v)
+    return t == "function" or t == "userdata"
+end
+
+local function getSpriteAux(sprite)
+    if type(sprite) == "table" then
+        return sprite
+    end
+    if isCallable(EEex_GetUDAux) then
+        local ok, aux = pcall(EEex_GetUDAux, sprite)
+        if ok and type(aux) == "table" then
+            return aux
+        end
+    end
+    return nil
+end
+
+function state.GetSpriteKitIdsOrNil(sprite)
+    if not sprite then return nil end
+    if sprite._kitIds ~= nil then return sprite._kitIds end
+    local bs = sprite.m_baseStats
+    if bs and bs.m_mageSpecUpperWord ~= nil and bs.m_mageSpecialization ~= nil then
+        local hi = bit.band(bs.m_mageSpecUpperWord, 0xFFFF)
+        local lo = bit.band(bs.m_mageSpecialization, 0xFFFF)
+        return bit.bor(bit.lshift(hi, 16), lo)
+    end
+    if isCallable(EEex_Sprite_GetStat) then
+        return EEex_Sprite_GetStat(sprite, 152) or 0
+    end
+    return nil
+end
+
+function state.IsEligibleElementalist(sprite, formIdx)
+    if (formIdx or 0) > 0 then
+        return true
+    end
+    local aux = getSpriteAux(sprite)
+    if aux and aux._cbkTidalSwapped then
+        return true
+    end
+    if state.kitIds >= 0 then
+        local kit = state.GetSpriteKitIdsOrNil(sprite)
+        if kit ~= nil and kit ~= state.kitIds then
+            return false
+        end
+    end
+    return true
+end
+
 -- Applies non-downgrading STR/DEX floors (DEX=9 in Earth) and non-additive DR/Elemental floors.
 function state.OnListsResolved(sprite)
     if not sprite then return false end
     local ds = sprite.m_derivedStats
     if not ds then return false end
 
-    state.SyncFormCharges(sprite)
-
     local formIdx, tierIdx = state.GetActiveFormAndTier(sprite)
-    state.SyncTidalHealing(sprite, formIdx == 2)
-
-    if formIdx == 0 then return false end
-    if state.stResolved >= 0 and state.HasSpellState(sprite, state.stResolved) then
+    if not state.IsEligibleElementalist(sprite, formIdx) then
         return false
     end
+
+    local aux = getSpriteAux(sprite)
+    if formIdx == 2 then
+        state.SyncTidalHealing(sprite, true)
+        if aux then
+            aux._cbkTidalSwapped = true
+        end
+    elseif not aux or aux._cbkTidalSwapped or not aux._cbkTidalInitialChecked then
+        state.SyncTidalHealing(sprite, false)
+        if aux then
+            aux._cbkTidalSwapped = false
+            aux._cbkTidalInitialChecked = true
+        end
+    end
+
+    if formIdx > 0 and state.stResolved >= 0 and state.HasSpellState(sprite, state.stResolved) then
+        return false
+    end
+
+    state.SyncFormCharges(sprite)
+
+    if formIdx == 0 then return false end
 
     local cfg = state.FORM_FLOORS[formIdx]
     if not cfg then return false end
@@ -524,7 +591,9 @@ if not state.listenersRegistered then
 
     if EEex_Sprite_AddQuickListsCheckedListener then
         EEex_Sprite_AddQuickListsCheckedListener(function(sprite)
-            pcall(state.SyncFormCharges, sprite)
+            if state.IsEligibleElementalist(sprite, 0) then
+                pcall(state.SyncFormCharges, sprite)
+            end
         end)
     end
 
