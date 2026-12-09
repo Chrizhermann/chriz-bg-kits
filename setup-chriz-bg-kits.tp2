@@ -1,6 +1,6 @@
 BACKUP ~weidu_external/backup/chriz-bg-kits~
 SUPPORT ~https://github.com/Chrizhermann/chriz-bg-kits~
-VERSION ~v0.3.2~
+VERSION ~v0.3.3~
 
 ALWAYS
   OUTER_SPRINT MOD_FOLDER ~chriz-bg-kits~
