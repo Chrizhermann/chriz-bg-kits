@@ -1129,6 +1129,27 @@ def test_08_lua_runtime_and_coexistence() -> None:
     g7.CBKElementalist.OnListsResolved(elm_sp)
     assert elm_sp.m_memorizedSpellsPriest[1][1].m_spellId == "SPPR103" and elm_sp.m_memorizedSpellsPriest[1][2].m_flags == 0
 
+    # Fast-exit check: non-Elementalist priest (different kit in m_baseStats) skips innate & priest spellbook scans!
+    non_elm_checks = lua7.eval("""
+        (function()
+            local refs = { innate = 0, priest = 0 }
+            local sp = {
+                m_baseStats = { m_mageSpecUpperWord = 0x4000, m_mageSpecialization = 0x0013 },
+                m_derivedStats = { m_spellStates = { get = function() return 0 end } },
+                _spellStates = {},
+                m_memorizedSpellsInnate = {
+                    getReference = function() refs.innate = refs.innate + 1; return {} end,
+                },
+                m_memorizedSpellsPriest = {
+                    getReference = function() refs.priest = refs.priest + 1; return {} end,
+                },
+            }
+            local res = CBKElementalist.OnListsResolved(sp)
+            return res, refs.innate, refs.priest
+        end)()
+    """)
+    assert non_elm_checks == (False, 0, 0)
+
     # Primal Penetration via CBKCombat: Fire Form halves MR on CheckSave & caps non-ELEMENTAL Fire res at 70%,
     # leaves ELEMENTAL (RACE=145) at 100%, and restores target stats immediately after!
     elm_sp._magicWeaponRes = "CBKEF14"

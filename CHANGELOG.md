@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.3.3 (2026-12-09) — Elementalist `ListsResolved` & `QuickListsChecked` Fast-Exit
+- **Elementalist (`220`, `M_CBKELM.lua`):** Added an O(1) `GetSpriteKitIdsOrNil` fast-exit before resolving priest memorization lists or innate lists when the sprite is not an `Elementalist`, and memoized `Tidal Healing` state so non-Elementalist party members (and steady-state Elementalists) skip 7-level spellbook scans on every `ListsResolved` / `QuickListsChecked` tick.
+
 ## v0.3.2 (2026-11-30) — Fire/Frost Shield & Elemental Form Insect Immunity + `op232` Effect-Order Fix
 - **Umberlee `Tempest Shroud` (`CBKUMB2`):** Added `stat 125 = 2`, `BLUE_FIRESHIELD`, `op206 SPPR319a/517a/717a`, and leading `op321` insect-swarm dispersal; moved `op232` (`CBKUMB2B`) to the final effect slot so engine `op232` self-immunity no longer suppresses icon `69` (`Fireshield (Blue)`) or insect-swarm protections.
 - **Elementalist `Elemental Ward (Fire)` (`CBKEL43`) & Level 12+ Elemental Forms (`CBKELF1`–`4` / `CBKEF13`–`44`):** Added `stat 125 = 1`, `RED_FIRESHIELD`, and `op206` insect-swarm blocking/dispersal (Level 12+ forms align with Druid Elemental Transformations); moved `op232` (`CBKELFA`) to the final effect slot in `CBKEL43` so all ward shield protections apply reliably.
